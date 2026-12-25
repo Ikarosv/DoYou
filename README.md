@@ -1,5 +1,15 @@
 # DoYou | Controle Financeiro 💲💲
 
+Aplicação de controle financeiro em PHP, MySQL e JavaScript com registro de movimentações e gráficos.
+
+## Por onde começar
+
+- [movimentacao.php](./movimentacao.php)
+- [grafico.php](./grafico.php)
+
+## Sugestão de validação
+
+Conferir o saldo do gráfico contra uma tabela de receitas e despesas fictícias.
 
 ## Descrição
 <p>  O <b>Controle Financeiro</b> pessoal é imprescindível para manter uma relação saudável com o próprio dinheiro, gastando dentro das possibilidades, sem endividamentos desnecessários. Além disso, o controle financeiro pessoal também é uma ótima forma de organizar seu orçamento.</p>
